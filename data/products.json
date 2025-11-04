@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Basundi",
+    "desc": "Slow‑reduced milk, cardamom, saffron — rich and silky.",
+    "price_kg": 680,
+    "price_half": 360,
+    "image": "assets/images/products/basundi.jpg",
+    "report": "assets/reports/basundi_report.pdf"
+  },
+  {
+    "name": "Paneer",
+    "desc": "Fresh, soft, and crumbly — perfect for gravies & grills.",
+    "price_kg": 420,
+    "price_half": 220,
+    "image": "assets/images/products/paneer.jpg",
+    "report": "assets/reports/paneer_report.pdf"
+  },
+  {
+    "name": "Shrikhand",
+    "desc": "Hand‑hung curd whipped with sugar and saffron.",
+    "price_kg": 520,
+    "price_half": 280,
+    "image": "assets/images/products/shrikhand.jpg",
+    "report": "assets/reports/shrikhand_report.pdf"
+  },
+  {
+    "name": "Gulab Jamun",
+    "desc": "Khoya dumplings soaked in delicate sugar syrup.",
+    "price_kg": 360,
+    "price_half": 200,
+    "image": "assets/images/products/gulab_jamun.jpg",
+    "report": "assets/reports/gulab_jamun_report.pdf"
+  },
+  {
+    "name": "Rasgulla",
+    "desc": "Feather‑light chhena balls in light syrup.",
+    "price_kg": 340,
+    "price_half": 190,
+    "image": "assets/images/products/rasgulla.jpg",
+    "report": "assets/reports/rasgulla_report.pdf"
+  }
+]
