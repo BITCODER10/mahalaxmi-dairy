@@ -7,12 +7,15 @@
 })();
 
 // 2) Fetch products and render grid
+let allProducts = [];
+
 async function loadProducts() {
   try {
     const res = await fetch('data/products.json', { cache: 'no-store' });
-    const products = await res.json();
-    renderProducts(products);
+    allProducts = await res.json();
+    renderProducts(allProducts);
     initScrollAnimations();
+    initSearch();
   } catch (err) {
     console.error('Failed to load products', err);
   }
@@ -83,6 +86,23 @@ async function initVisitorCount() {
     console.warn('Could not fetch visitor count', err);
     // Keep it hidden if it fails
   }
+}
+
+// 5) Search Functionality
+function initSearch() {
+  const searchInput = document.getElementById('searchInput');
+  if (!searchInput) return;
+
+  searchInput.addEventListener('input', (e) => {
+    const term = e.target.value.toLowerCase();
+    const filtered = allProducts.filter(p =>
+      p.name.toLowerCase().includes(term) ||
+      (p.desc && p.desc.toLowerCase().includes(term))
+    );
+    renderProducts(filtered);
+    // Re-init animations for new elements
+    initScrollAnimations();
+  });
 }
 
 // Kick-off

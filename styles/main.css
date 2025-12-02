@@ -148,6 +148,36 @@ a {
 .section-header p {
   font-size: 24px;
   color: var(--text-secondary);
+  margin-bottom: 30px;
+}
+
+.search-container {
+  max-width: 400px;
+  margin: 0 auto;
+  position: relative;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 16px 24px;
+  font-size: 16px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+#searchInput:focus {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.05);
+}
+
+#searchInput::placeholder {
+  color: rgba(255, 255, 255, 0.4);
 }
 
 .product-grid {
