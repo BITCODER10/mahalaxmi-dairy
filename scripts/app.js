@@ -63,5 +63,28 @@ function initScrollAnimations() {
   els.forEach(el => io.observe(el));
 }
 
+// 4) Visitor Counter
+async function initVisitorCount() {
+  const counterEl = document.getElementById('visitor-counter');
+  const countSpan = document.getElementById('visits-count');
+
+  if (!counterEl || !countSpan) return;
+
+  try {
+    // Using counterapi.dev as it is more reliable
+    const res = await fetch('https://api.counterapi.dev/v1/mahalaxmi_dairy/visits/up');
+    const data = await res.json();
+
+    if (data.count) {
+      countSpan.textContent = new Intl.NumberFormat('en-IN').format(data.count);
+      counterEl.style.display = 'inline-flex';
+    }
+  } catch (err) {
+    console.warn('Could not fetch visitor count', err);
+    // Keep it hidden if it fails
+  }
+}
+
 // Kick-off
 loadProducts();
+initVisitorCount();
