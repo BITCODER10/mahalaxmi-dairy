@@ -38,5 +38,69 @@
     "price_half": 190,
     "image": "assets/images/products/rasgulla.jpg",
     "report": "assets/reports/rasgulla_report.pdf"
+  },
+  {
+    "name": "Cow Ghee",
+    "desc": "Golden, aromatic, and pure — traditional bilona method.",
+    "price_kg": 750,
+    "price_half": 390,
+    "image": "assets/images/products/cow_ghee.jpg",
+    "report": "assets/reports/cow_ghee_report.pdf"
+  },
+  {
+    "name": "Buffalo Ghee",
+    "desc": "Rich, granular texture with authentic aroma.",
+    "price_kg": 850,
+    "price_half": 440,
+    "image": "assets/images/products/buffalo_ghee.jpg",
+    "report": "assets/reports/buffalo_ghee_report.pdf"
+  },
+  {
+    "name": "White Butter",
+    "desc": "Freshly churned unsalted butter (Loni).",
+    "price_kg": 550,
+    "price_half": 290,
+    "image": "assets/images/products/butter.jpg",
+    "report": "assets/reports/butter_report.pdf"
+  },
+  {
+    "name": "Thick Lassi",
+    "desc": "Creamy, sweet yoghurt drink topped with malai.",
+    "price_kg": 160,
+    "price_half": 90,
+    "image": "assets/images/products/lassi.jpg",
+    "report": "assets/reports/lassi_report.pdf"
+  },
+  {
+    "name": "Fresh Dahi",
+    "desc": "Thick, set curd with natural sweetness.",
+    "price_kg": 120,
+    "price_half": 70,
+    "image": "assets/images/products/dahi.jpg",
+    "report": "assets/reports/dahi_report.pdf"
+  },
+  {
+    "name": "Fresh Khoya",
+    "desc": "Pure milk solids for your traditional sweets.",
+    "price_kg": 440,
+    "price_half": 230,
+    "image": "assets/images/products/khoya.jpg",
+    "report": "assets/reports/khoya_report.pdf"
+  },
+  {
+    "name": "Kesar Peda",
+    "desc": "Saffron infused milk fudge, melting soft.",
+    "price_kg": 620,
+    "price_half": 320,
+    "image": "assets/images/products/kesar_peda.jpg",
+    "report": "assets/reports/kesar_peda_report.pdf"
+  },
+  {
+    "name": "Malai Peda",
+    "desc": "Classic creamy milk fudge, mildly sweet.",
+    "price_kg": 600,
+    "price_half": 310,
+    "image": "assets/images/products/malai_peda.jpg",
+    "report": "assets/reports/malai_peda_report.pdf"
   }
 ]

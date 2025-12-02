@@ -1,94 +1,83 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mahalakshmi Dairy</title>
-  <meta name="description" content="Premium dairy delicacies — Basundi, Paneer and more. Fresh. Pure. Tested." />
-  <link rel="preload" href="styles/main.css" as="style" />
+  <title>Mahalakshmi Dairy | Pure. Fresh. Premium.</title>
+  <meta name="description"
+    content="Experience the finest dairy delicacies. Crafted with passion, delivered with purity." />
   <link rel="stylesheet" href="styles/main.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='24' font-size='24'>🐄</text></svg>">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='24' font-size='24'>🥛</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
-<body>
-  <!-- Preloader: Cow pouring milk into a bucket -->
-  <div id="preloader" aria-hidden="true">
-    <div class="loader">
-      <!-- SVG animation (pure SVG/CSS, no images) -->
-      <svg viewBox="0 0 300 180" class="loader-svg" role="img" aria-label="Loading: cow pouring milk into bucket">
-        <!-- Cow body (minimal silhouette) -->
-        <g fill="currentColor" class="cow">
-          <path d="M40 100 q20-40 60-40 h50 q40 0 60 40 v20 h-10 q-10 20-30 20 h-90 q-20 0-30-20 h-10z"/>
-          <!-- Head -->
-          <circle cx="190" cy="80" r="18"/>
-          <circle cx="198" cy="78" r="2" fill="#fff"/>
-          <circle cx="186" cy="78" r="2" fill="#fff"/>
-          <!-- Tail -->
-          <path d="M50 95 q-20 -20 -25 -35" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>
-        </g>
-        <!-- Tilted bucket -->
-        <g class="bucket" transform="translate(240,110) rotate(-15)">
-          <rect x="-12" y="-8" width="24" height="26" rx="4" fill="currentColor"/>
-          <rect x="-14" y="-10" width="28" height="6" rx="3" fill="currentColor"/>
-        </g>
-        <!-- Milk stream -->
-        <path class="milk" d="M205,95 C230,110 240,120 244,128" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="round"/>
-      </svg>
-      <p>Pouring freshness…</p>
-    </div>
-  </div>
 
-  <!-- Header / Nav -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand">
-        <span class="logo">🐄</span>
-        <span class="wordmark">Mahalakshmi Dairy</span>
-      </div>
-      <nav aria-label="primary">
+<body>
+
+  <!-- Navigation -->
+  <nav class="global-nav">
+    <div class="nav-content">
+      <a href="#" class="brand">Mahalakshmi</a>
+      <div class="nav-links">
         <a href="#products">Products</a>
-        <a href="#quality">Quality</a>
+        <a href="#story">Our Story</a>
         <a href="#contact">Contact</a>
-      </nav>
+      </div>
     </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section">
+    <div class="hero-content fade-in-up">
+      <h1 class="hero-title">Pure. <br>Simple. <br>Divine.</h1>
+      <p class="hero-subtitle">Dairy, redefined. Experience the taste of absolute purity.</p>
+      <a href="#products" class="cta-button">View Collection</a>
+    </div>
+    <div class="hero-background"></div>
   </header>
 
-  <!-- Hero -->
-  <section class="hero">
-    <div class="container hero-inner">
-      <h1>Pure. Elegant. Truly <span>Fresh</span>.</h1>
-      <p>Crafted dairy delicacies with lab‑tested purity. Experience Basundi, Paneer and more — the Apple‑like simplicity you can taste.</p>
-      <a class="cta" href="#products">Explore Products</a>
+  <!-- Product Showcase (Bento Grid) -->
+  <main id="products" class="main-content">
+    <section class="section-header fade-in-on-scroll">
+      <h2>The Collection</h2>
+      <p>Handcrafted for the connoisseur.</p>
+    </section>
+
+    <div id="productGrid" class="product-grid">
+      <!-- Products will be injected here -->
+    </div>
+  </main>
+
+  <!-- Quality / Story -->
+  <section id="story" class="story-section">
+    <div class="story-content fade-in-on-scroll">
+      <h2>Transparency is our ingredient.</h2>
+      <p>Every batch is tested. Every product is traceable. We believe in the absolute sanctity of what you consume.</p>
     </div>
   </section>
 
-  <!-- Products Grid -->
-  <main id="products" class="container products">
-    <h2>Signature Products</h2>
-    <div id="productGrid" class="grid" aria-live="polite"></div>
-  </main>
-
-  <!-- Quality Section -->
-  <section id="quality" class="container quality">
-    <h2>Quality & Transparency</h2>
-    <p>Every batch undergoes rigorous testing. View lab test reports on each product card. Our ingredients are sourced fresh daily.</p>
-  </section>
-
-  <!-- Contact / Footer -->
-  <footer id="contact" class="site-footer">
-    <div class="container footer-inner">
-      <div>
+  <!-- Footer -->
+  <footer id="contact" class="global-footer">
+    <div class="footer-content">
+      <div class="footer-column">
         <h3>Mahalakshmi Dairy</h3>
-        <p>Freshness you can trust. Since 2023.</p>
+        <p>Pune, Maharashtra</p>
       </div>
-      <div class="footer-links">
-        <a href="#products">Products</a>
-        <a href="#quality">Quality</a>
-        <a href="#" aria-disabled="true" tabindex="-1">Careers (coming soon)</a>
+      <div class="footer-column">
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+        <a href="#">Email Us</a>
       </div>
-      <div class="copyright">© <span id="year"></span> Mahalakshmi Dairy</div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Mahalakshmi Dairy. All rights reserved.</p>
+      </div>
     </div>
   </footer>
 
-  <script defer src="scripts/app.js"></script>
+  <script src="scripts/app.js"></script>
 </body>
+
 </html>
