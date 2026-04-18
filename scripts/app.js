@@ -16,6 +16,12 @@ async function loadProducts() {
     renderProducts(allProducts);
     initScrollAnimations();
     initSearch();
+    
+    // Hide loader smoothly
+    setTimeout(() => {
+      const loader = document.getElementById('globalLoader');
+      if (loader) loader.classList.add('hide-loader');
+    }, 1500);
   } catch (err) {
     console.error('Failed to load products', err);
   }
