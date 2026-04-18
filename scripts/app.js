@@ -41,8 +41,7 @@ function renderProducts(items) {
         </div>
         <div class="card-footer">
           <div class="prices">
-            <span class="price-tag">1 kg · ${money(p.price_kg)}</span>
-            ${p.price_half ? `<span class="price-tag">½ kg · ${money(p.price_half)}</span>` : ''}
+            ${p.variants && p.variants.length ? p.variants.map(v => `<span class="price-tag">${v.size} · ${money(v.price)}</span>`).join('') : ''}
           </div>
           <a class="lab-report" href="${p.report}" target="_blank" rel="noopener noreferrer">Lab Report ↗</a>
         </div>

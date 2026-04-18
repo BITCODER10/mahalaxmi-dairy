@@ -1,106 +1,185 @@
 [
   {
-    "name": "Basundi",
-    "desc": "Slow‑reduced milk, cardamom, saffron — rich and silky.",
-    "price_kg": 680,
-    "price_half": 360,
-    "image": "assets/images/products/basundi.jpg",
-    "report": "assets/reports/basundi_report.pdf"
+    "name": "Buffalo Milk",
+    "desc": "Fresh, rich, and creamy natural buffalo milk.",
+    "image": "assets/images/products/buffalo_milk.png",
+    "variants": [
+      { "size": "1 Ltr", "price": 76 }
+    ]
   },
   {
-    "name": "Paneer",
-    "desc": "Fresh, soft, and crumbly — perfect for gravies & grills.",
-    "price_kg": 420,
-    "price_half": 220,
-    "image": "assets/images/products/paneer.jpg",
-    "report": "assets/reports/paneer_report.pdf"
-  },
-  {
-    "name": "Shrikhand",
-    "desc": "Hand‑hung curd whipped with sugar and saffron.",
-    "price_kg": 520,
-    "price_half": 280,
-    "image": "assets/images/products/shrikhand.jpg",
-    "report": "assets/reports/shrikhand_report.pdf"
-  },
-  {
-    "name": "Gulab Jamun",
-    "desc": "Khoya dumplings soaked in delicate sugar syrup.",
-    "price_kg": 360,
-    "price_half": 200,
-    "image": "assets/images/products/gulab_jamun.jpg",
-    "report": "assets/reports/gulab_jamun_report.pdf"
-  },
-  {
-    "name": "Rasgulla",
-    "desc": "Feather‑light chhena balls in light syrup.",
-    "price_kg": 340,
-    "price_half": 190,
-    "image": "assets/images/products/rasgulla.jpg",
-    "report": "assets/reports/rasgulla_report.pdf"
-  },
-  {
-    "name": "Cow Ghee",
-    "desc": "Golden, aromatic, and pure — traditional bilona method.",
-    "price_kg": 750,
-    "price_half": 390,
-    "image": "assets/images/products/cow_ghee.jpg",
-    "report": "assets/reports/cow_ghee_report.pdf"
-  },
-  {
-    "name": "Buffalo Ghee",
-    "desc": "Rich, granular texture with authentic aroma.",
-    "price_kg": 850,
-    "price_half": 440,
-    "image": "assets/images/products/buffalo_ghee.jpg",
-    "report": "assets/reports/buffalo_ghee_report.pdf"
-  },
-  {
-    "name": "White Butter",
-    "desc": "Freshly churned unsalted butter (Loni).",
-    "price_kg": 550,
-    "price_half": 290,
-    "image": "assets/images/products/butter.jpg",
-    "report": "assets/reports/butter_report.pdf"
-  },
-  {
-    "name": "Thick Lassi",
-    "desc": "Creamy, sweet yoghurt drink topped with malai.",
-    "price_kg": 160,
-    "price_half": 90,
-    "image": "assets/images/products/lassi.jpg",
-    "report": "assets/reports/lassi_report.pdf"
+    "name": "Cow Milk",
+    "desc": "Pure, light, and nutritious fresh cow milk.",
+    "image": "assets/images/products/cow_milk.png",
+    "variants": [
+      { "size": "1 Ltr", "price": 58 }
+    ]
   },
   {
     "name": "Fresh Dahi",
     "desc": "Thick, set curd with natural sweetness.",
-    "price_kg": 120,
-    "price_half": 70,
     "image": "assets/images/products/dahi.jpg",
-    "report": "assets/reports/dahi_report.pdf"
+    "report": "assets/reports/dahi_report.pdf",
+    "variants": [
+      { "size": "1 kg", "price": 120 },
+      { "size": "500 gm", "price": 70 }
+    ]
   },
   {
-    "name": "Fresh Khoya",
-    "desc": "Pure milk solids for your traditional sweets.",
-    "price_kg": 440,
-    "price_half": 230,
-    "image": "assets/images/products/khoya.jpg",
-    "report": "assets/reports/khoya_report.pdf"
+    "name": "Taak",
+    "desc": "Indian spiced buttermilk garnished with fresh coriander.",
+    "image": "assets/images/products/taak.png",
+    "variants": [
+      { "size": "200ml", "price": 12 }
+    ]
+  },
+  {
+    "name": "Paneer",
+    "desc": "Fresh, soft, and crumbly — perfect for gravies & grills.",
+    "image": "assets/images/products/paneer.jpg",
+    "report": "assets/reports/paneer_report.pdf",
+    "variants": [
+      { "size": "1 kg", "price": 420 },
+      { "size": "500 gm", "price": 220 }
+    ]
+  },
+  {
+    "name": "Malai Paneer",
+    "desc": "Premium, soft, and rich paneer cubes.",
+    "image": "assets/images/products/malai_paneer.png",
+    "variants": [
+      { "size": "1 kg", "price": 275 }
+    ]
+  },
+  {
+    "name": "White Butter",
+    "desc": "Freshly churned unsalted butter (Loni).",
+    "image": "assets/images/products/butter.jpg",
+    "report": "assets/reports/butter_report.pdf",
+    "variants": [
+      { "size": "1 kg", "price": 550 },
+      { "size": "500 gm", "price": 290 }
+    ]
+  },
+  {
+    "name": "Cow Ghee",
+    "desc": "Golden, aromatic, and pure — traditional bilona method.",
+    "image": "assets/images/products/cow_ghee.jpg",
+    "report": "assets/reports/cow_ghee_report.pdf",
+    "variants": [
+      { "size": "1 kg", "price": 750 },
+      { "size": "500 gm", "price": 390 }
+    ]
+  },
+  {
+    "name": "Buffalo Ghee",
+    "desc": "Rich, granular texture with authentic aroma.",
+    "image": "assets/images/products/buffalo_ghee.jpg",
+    "report": "assets/reports/buffalo_ghee_report.pdf",
+    "variants": [
+      { "size": "1 kg", "price": 850 },
+      { "size": "500 gm", "price": 440 }
+    ]
+  },
+  {
+    "name": "Shrikhand",
+    "desc": "Hand‑hung curd whipped with sugar and saffron.",
+    "image": "assets/images/products/shrikhand.jpg",
+    "report": "assets/reports/shrikhand_report.pdf",
+    "variants": [
+      { "size": "250gm", "price": 80 }
+    ]
+  },
+  {
+    "name": "Amrakhand",
+    "desc": "Rich creamy Mango Shrikhand garnished with chopped nuts.",
+    "image": "assets/images/products/amrakhand.png",
+    "variants": [
+      { "size": "250gm", "price": 90 }
+    ]
+  },
+  {
+    "name": "Basundi",
+    "desc": "Slow‑reduced milk, cardamom, saffron — rich and silky.",
+    "image": "assets/images/products/basundi.jpg",
+    "report": "assets/reports/basundi_report.pdf",
+    "variants": [
+      { "size": "250gm", "price": 90 }
+    ]
+  },
+  {
+    "name": "Mango Lassi",
+    "desc": "Rich, creamy mango lassi topped with saffron and pistachios.",
+    "image": "assets/images/products/mango_lassi.png",
+    "variants": [
+      { "size": "200ml", "price": 35 }
+    ]
+  },
+  {
+    "name": "Thick Lassi",
+    "desc": "Creamy, sweet yoghurt drink topped with malai.",
+    "image": "assets/images/products/lassi.jpg",
+    "report": "assets/reports/lassi_report.pdf",
+    "variants": [
+      { "size": "200ml", "price": 30 }
+    ]
   },
   {
     "name": "Kesar Peda",
     "desc": "Saffron infused milk fudge, melting soft.",
-    "price_kg": 620,
-    "price_half": 320,
     "image": "assets/images/products/kesar_peda.jpg",
-    "report": "assets/reports/kesar_peda_report.pdf"
+    "report": "assets/reports/kesar_peda_report.pdf",
+    "variants": [
+      { "size": "1 kg", "price": 620 },
+      { "size": "500 gm", "price": 320 }
+    ]
   },
   {
     "name": "Malai Peda",
     "desc": "Classic creamy milk fudge, mildly sweet.",
-    "price_kg": 600,
-    "price_half": 310,
     "image": "assets/images/products/malai_peda.jpg",
-    "report": "assets/reports/malai_peda_report.pdf"
+    "report": "assets/reports/malai_peda_report.pdf",
+    "variants": [
+      { "size": "1 kg", "price": 600 },
+      { "size": "500 gm", "price": 310 }
+    ]
+  },
+  {
+    "name": "Fresh Khoya",
+    "desc": "Pure milk solids for your traditional sweets.",
+    "image": "assets/images/products/khoya.jpg",
+    "report": "assets/reports/khoya_report.pdf",
+    "variants": [
+      { "size": "1 kg", "price": 440 },
+      { "size": "500 gm", "price": 230 }
+    ]
+  },
+  {
+    "name": "Khawa",
+    "desc": "Premium crumbled fresh milk solids.",
+    "image": "assets/images/products/khawa.png",
+    "variants": [
+      { "size": "250gm", "price": 90 }
+    ]
+  },
+  {
+    "name": "Gulab Jamun",
+    "desc": "Khoya dumplings soaked in delicate sugar syrup.",
+    "image": "assets/images/products/gulab_jamun.jpg",
+    "report": "assets/reports/gulab_jamun_report.pdf",
+    "variants": [
+      { "size": "1 kg", "price": 360 },
+      { "size": "500 gm", "price": 200 }
+    ]
+  },
+  {
+    "name": "Rasgulla",
+    "desc": "Feather‑light chhena balls in light syrup.",
+    "image": "assets/images/products/rasgulla.jpg",
+    "report": "assets/reports/rasgulla_report.pdf",
+    "variants": [
+      { "size": "1 kg", "price": 340 },
+      { "size": "500 gm", "price": 190 }
+    ]
   }
 ]
