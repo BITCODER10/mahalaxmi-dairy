@@ -87,19 +87,28 @@ async function initVisitorCount() {
     countSpan.textContent = new Intl.NumberFormat('en-IN').format(prevVisits);
     counterEl.style.display = 'inline-flex';
     
-    // Trigger SVG milk drop animation
-    setTimeout(() => {
-      counterEl.classList.add('animate');
-    }, 300);
+    // Animate only when the counter scrolls into view
+    const observer = new IntersectionObserver((entries) => {
+      if (entries[0].isIntersecting) {
+        observer.disconnect();
+        
+        // Trigger SVG milk drop animation
+        setTimeout(() => {
+          counterEl.classList.add('animate');
+        }, 300);
 
-    // When milk drop hits (0.8s later), tick up the counter
-    setTimeout(() => {
-      countSpan.textContent = new Intl.NumberFormat('en-IN').format(totalVisits);
-      countSpan.classList.add('updated');
-      
-      // Remove pulse after it finishes
-      setTimeout(() => countSpan.classList.remove('updated'), 500);
-    }, 1100);
+        // When milk drop hits (0.8s later), tick up the counter
+        setTimeout(() => {
+          countSpan.textContent = new Intl.NumberFormat('en-IN').format(totalVisits);
+          countSpan.classList.add('updated');
+          
+          // Remove pulse after it finishes
+          setTimeout(() => countSpan.classList.remove('updated'), 500);
+        }, 1100);
+      }
+    }, { threshold: 0.5 });
+
+    observer.observe(counterEl);
   }
 
   try {
