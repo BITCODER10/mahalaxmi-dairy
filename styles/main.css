@@ -407,15 +407,42 @@ a {
 }
 
 .global-loader img {
-  width: 100%;
-  max-width: 450px;
+  width: 95vw;
+  max-width: 1600px;
+  height: auto;
+  object-fit: contain;
   border-radius: 20px;
   animation: floatLoader 3s infinite alternate ease-in-out;
 }
 
+@media (min-width: 481px) {
+  .global-loader img {
+    width: 85vw;
+  }
+}
+
+@media (min-width: 769px) {
+  .global-loader img {
+    width: 75vw;
+  }
+}
+
+@media (min-width: 1025px) {
+  .global-loader img {
+    width: 65vw;
+  }
+}
+
 @keyframes floatLoader {
-  0% { opacity: 0.8; transform: translateY(0px) scale(0.98); }
-  100% { opacity: 1; transform: translateY(-10px) scale(1.02); }
+  0% {
+    opacity: 0.8;
+    transform: translateY(0px) scale(0.98);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(-10px) scale(1.02);
+  }
 }
 
 .global-loader.hide-loader {

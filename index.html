@@ -19,7 +19,15 @@
 
   <!-- Loading Screen -->
   <div id="globalLoader" class="global-loader">
-    <img src="assets/images/farmer_loading.png" alt="Loading Mahalakhsmi Dairy..." />
+    <img srcset="
+         assets/images/farmer_loading_sm.png 400w,
+         assets/images/farmer_loading_md.png 800w,
+         assets/images/farmer_loading_lg.png 1200w,
+         assets/images/farmer_loading_xl.png 1600w,
+         assets/images/farmer_loading_xxl.png 2400w,
+         assets/images/farmer_loading.png 3000w"
+         sizes="(max-width: 480px) 95vw, (max-width: 768px) 85vw, (max-width: 1024px) 75vw, 65vw"
+         src="assets/images/farmer_loading.png" alt="Loading Mahalakhsmi Dairy..." />
   </div>
 
   <!-- Navigation -->
