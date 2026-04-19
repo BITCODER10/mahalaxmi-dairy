@@ -89,8 +89,22 @@
       <div class="footer-bottom">
         <p>&copy; <span id="year"></span> Mahalakshmi Dairy. All rights reserved.</p>
         <div id="visitor-counter" class="visitor-counter" style="display: none;">
-          <span class="visitor-label">Visits:</span>
-          <span id="visits-count">...</span>
+          <div class="glass-animation">
+            <svg class="milk-glass" width="24" height="30" viewBox="0 0 24 30" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <clipPath id="glassClip">
+                  <path d="M4.5 2 L6 26 C6.5 28 8 28 12 28 C16 28 17.5 28 18 26 L19.5 2 Z" />
+                </clipPath>
+              </defs>
+              <path class="glass-outline" d="M4 2 L6 26 C6.5 27.5 8 28 12 28 C16 28 17.5 27.5 18 26 L20 2" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <rect class="milk-fill" x="0" y="0" width="24" height="30" fill="#fff" clip-path="url(#glassClip)" />
+              <circle class="milk-drop" cx="12" cy="-10" r="2.5" fill="#fff" />
+            </svg>
+          </div>
+          <div class="counter-text">
+            <span class="visitor-label">VISITS</span>
+            <span id="visits-count">...</span>
+          </div>
         </div>
       </div>
     </div>

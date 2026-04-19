@@ -49,7 +49,7 @@ function renderProducts(items) {
           <div class="prices">
             ${p.variants && p.variants.length ? p.variants.map(v => `<span class="price-tag">${v.size} · ${money(v.price)}</span>`).join('') : ''}
           </div>
-          <a class="lab-report" href="${p.report}" target="_blank" rel="noopener noreferrer">Lab Report ↗</a>
+
         </div>
       </div>
     </article>
@@ -78,19 +78,53 @@ async function initVisitorCount() {
 
   if (!counterEl || !countSpan) return;
 
-  try {
-    // Using counterapi.dev as it is more reliable
-    const res = await fetch('https://api.counterapi.dev/v1/mahalaxmi_dairy/visits/up');
-    const data = await res.json();
+  function triggerCounterUI(visits) {
+    const BASE_COUNT = 2573;
+    const totalVisits = BASE_COUNT + visits;
+    const prevVisits = totalVisits - 1; 
+    
+    // Show old count immediately
+    countSpan.textContent = new Intl.NumberFormat('en-IN').format(prevVisits);
+    counterEl.style.display = 'inline-flex';
+    
+    // Trigger SVG milk drop animation
+    setTimeout(() => {
+      counterEl.classList.add('animate');
+    }, 300);
 
+    // When milk drop hits (0.8s later), tick up the counter
+    setTimeout(() => {
+      countSpan.textContent = new Intl.NumberFormat('en-IN').format(totalVisits);
+      countSpan.classList.add('updated');
+      
+      // Remove pulse after it finishes
+      setTimeout(() => countSpan.classList.remove('updated'), 500);
+    }, 1100);
+  }
+
+  try {
+    // Attempt fetch with short timeout to not leave UI hanging if API is down
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 2000);
+    
+    // Unique namespace to reset counter for this feature
+    const res = await fetch('https://api.counterapi.dev/v1/mahalaxmi_dairy_milk_counter/visits/up', { signal: controller.signal });
+    clearTimeout(timeoutId);
+    
+    const data = await res.json();
     if (data.count) {
-      countSpan.textContent = new Intl.NumberFormat('en-IN').format(data.count);
-      counterEl.style.display = 'inline-flex';
+      triggerCounterUI(data.count);
+      return; // Success
     }
   } catch (err) {
-    console.warn('Could not fetch visitor count', err);
-    // Keep it hidden if it fails
+    console.warn('Network counter failed, falling back to local.', err);
   }
+
+  // Fallback to local storage if API fails or blocks
+  let localCount = parseInt(localStorage.getItem('mx_visits_fallback') || '0', 10);
+  localCount += 1;
+  localStorage.setItem('mx_visits_fallback', localCount);
+  triggerCounterUI(localCount);
 }
 
 // 5) Search Functionality
